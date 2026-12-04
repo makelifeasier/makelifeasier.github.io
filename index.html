@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>实用工具与指南项目目录</title>
+  <meta name="description" content="精简项目目录，收录学习通课件批量下载、兰大课表 Android、Mihomo Kill Switch for Windows、Obsidian 三端同步手册与 Goodreads to StoryGraph CSV checker。">
+  <link rel="canonical" href="https://makelifeasier.github.io/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --link: #0b57d0;
+      --link-hover: #0842a0;
+      --focus: #0b57d0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111315;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --link: #8ab4f8;
+        --link-hover: #aecbfa;
+        --focus: #8ab4f8;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2.5rem 1.25rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.625rem;
+      line-height: 1.3;
+    }
+
+    .lead {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    li {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    a {
+      display: inline-block;
+      color: var(--link);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      padding: 0.125rem 0;
+    }
+
+    a:hover {
+      color: var(--link-hover);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    p.desc {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>项目目录</h1>
+      <p class="lead">以下收录五个工具与文档项目，可按名称直接访问对应页面。</p>
+    </header>
+
+    <ul aria-label="项目列表">
+      <li>
+        <a href="https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/">学习通课件批量下载</a>
+        <p class="desc">用于批量下载学习通课程课件与 PDF 资料的工具页面。</p>
+      </li>
+      <li>
+        <a href="https://makelifeasier.github.io/LZU-timetable-manager/">兰大课表 Android</a>
+        <p class="desc">面向兰州大学学生的 Android 课表管理工具与使用说明。</p>
+      </li>
+      <li>
+        <a href="https://makelifeasier.github.io/mihomo-kill-switch-windows/">Mihomo Kill Switch for Windows</a>
+        <p class="desc">适用于 Windows 平台 Mihomo 环境的网络断流保护（Kill Switch）工具说明。</p>
+      </li>
+      <li>
+        <a href="https://makelifeasier.github.io/obsidian-sync-deploy/">Obsidian 三端同步手册</a>
+        <p class="desc">面向多设备三端场景的 Obsidian 笔记同步部署参考手册。</p>
+      </li>
+      <li>
+        <a href="https://book-migration-checker.pages.dev/">Goodreads to StoryGraph CSV checker</a>
+        <p class="desc">用于检查从 Goodreads 导出并迁移到 StoryGraph 时的 CSV 数据文件。</p>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
